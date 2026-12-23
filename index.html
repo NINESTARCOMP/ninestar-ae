@@ -4,8 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nine Star Trading Co. | Premium Timber &amp; Wood Products, Dubai</title>
-<meta name="description" content="Nine Star Trading Co. — premium plywood, hardwood, softwood and timber boards in Dubai, UAE. Trusted by contractors and developers across the Emirates.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪵</text></svg>">
+<meta name="description" content="Nine Star Trading Co. — importer and supplier of plywood, veneer, hardwood, softwood, timber and boards in Dubai, UAE. Trusted on major projects for over 25 years.">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -16,12 +18,7 @@
 <header class="site-header" id="top">
   <div class="wrap header-inner">
     <a class="brand" href="#top">
-      <svg class="brand-mark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="Nine Star Trading Co. logo">
-        <polygon points="50,2 60.58,35.44 95.65,35.17 67.12,55.56 78.21,88.83 50,68 21.79,88.83 32.88,55.56 4.35,35.17 39.42,35.44" fill="#6E2A22"/>
-        <circle cx="50" cy="50" r="23" fill="none" stroke="#1a1a1a" stroke-width="3.5"/>
-        <circle cx="50" cy="50" r="19" fill="#fff"/>
-        <path d="M50 37 C59 42 60 59 50 65 C40 59 41 42 50 37 Z" fill="#1a1a1a"/>
-      </svg>
+      <img class="brand-mark" src="images/logo.png" alt="Nine Star Trading Co. logo">
       <span class="brand-text">Nine&nbsp;Star<br><span>Trading&nbsp;Co.</span></span>
     </a>
     <nav class="main-nav">
@@ -29,6 +26,7 @@
       <a href="#products">Products</a>
       <a href="#why">Why Us</a>
       <a href="#testimonials">Clients</a>
+      <a href="#owner">Owner</a>
       <a href="#contact">Contact</a>
       <a class="nav-cta" href="https://www.ninestarproperties.ae" target="_blank" rel="noopener">Nine Star Properties &rarr;</a>
     </nav>
@@ -43,41 +41,61 @@
   <a href="#products">Products</a>
   <a href="#why">Why Us</a>
   <a href="#testimonials">Clients</a>
+  <a href="#owner">Owner</a>
   <a href="#contact">Contact</a>
   <a href="https://www.ninestarproperties.ae" target="_blank" rel="noopener">Nine Star Properties &rarr;</a>
 </nav>
 
 <section class="hero">
-  <div class="hero-grain"></div>
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-inner">
     <p class="eyebrow">Est. in Dubai &middot; Over 25 years in timber</p>
-    <h1>Premium timber,<br>built on trust.</h1>
-    <p class="hero-sub">Nine Star Trading Co. supplies plywood, hardwood, softwood and timber boards to contractors, developers and workshops across the UAE — graded, sourced and delivered with the same care that built the Nine Star name.</p>
+    <h1>One-stop solution<br>for every wood need.</h1>
+    <p class="hero-sub">Nine Star Trading Co. imports and supplies plywood, veneer, hardwood, softwood, timber and boards to contractors, developers, consultants and interior designers across the UAE — specified and used on major high-end projects for over two decades.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#contact">Get a Quote</a>
       <a class="btn btn-ghost" href="#products">View Products</a>
+    </div>
+    <div class="hero-badges">
+      <div class="hero-badge"><span>800+</span>Products</div>
+      <div class="hero-badge"><span>427+</span>Happy Clients</div>
+      <div class="hero-badge"><span>25+</span>Years Trading</div>
     </div>
   </div>
 </section>
 
 <section class="stats">
   <div class="wrap stats-grid">
-    <div class="stat"><span class="stat-num">800+</span><span class="stat-label">Products</span></div>
-    <div class="stat"><span class="stat-num">427</span><span class="stat-label">Happy Clients</span></div>
-    <div class="stat"><span class="stat-num">225</span><span class="stat-label">Projects Complete</span></div>
-    <div class="stat"><span class="stat-num">4</span><span class="stat-label">Locations</span></div>
+    <div class="stat reveal"><span class="stat-num" data-target="800">0</span><span class="stat-label">Products</span></div>
+    <div class="stat reveal"><span class="stat-num" data-target="427">0</span><span class="stat-label">Happy Clients</span></div>
+    <div class="stat reveal"><span class="stat-num" data-target="225">0</span><span class="stat-label">Projects Complete</span></div>
+    <div class="stat reveal"><span class="stat-num" data-target="4">0</span><span class="stat-label">Locations</span></div>
   </div>
 </section>
 
 <section class="about" id="about">
   <div class="wrap about-grid">
-    <div class="about-copy">
-      <p class="section-eyebrow">About Nine Star Trading Co.</p>
-      <h2>Timber trading, done right.</h2>
-      <p>For over 25 years, Nine Star Trading Co. has been a trusted name in the UAE's timber industry, supplying high-grade wood products to contractors, carpenters, developers and retailers across Dubai and beyond. We're part of the wider Nine Star group, alongside our property and investment arms, built on the same principle: do business the honest way.</p>
-      <p>From structural plywood for formwork to fine hardwood for joinery, our stock is sourced from reputable mills, carefully graded, and held across four locations so our clients get what they need, when they need it.</p>
+    <div class="about-copy reveal">
+      <p class="section-eyebrow">Who We Are</p>
+      <h2>One-stop solution for all your wooden material needs.</h2>
+      <p>Nine Star Trading Co. LLC is an importer of wood and veneer, and a supplier of a wide range of interior and exterior wood products that have been specified and used in major high-end projects throughout the Middle East for over 20 years. We cater to the innovative needs of wood workers, consultants, interior designers and contractors.</p>
+      <p>With over two decades of experience in timber, we've grown across the UAE, the wider Middle East, Asia, Europe and Africa — positioned as one of the market's leading suppliers of wood and veneer, with a large stock, exceptional service and expertise built from day one. Our success is driven by our loyal customers and team, and our unrelenting focus on delivering results the right way: operating responsibly and executing with excellence.</p>
+      <div class="about-projects">
+        <p class="about-projects-label">Trusted on major projects including</p>
+        <div class="chip-row">
+          <span class="chip">Burj Khalifa</span>
+          <span class="chip">Dubai Mall</span>
+          <span class="chip">Palm Jumeirah</span>
+          <span class="chip">Hilton Hotels</span>
+          <span class="chip">Arabian Ranches</span>
+          <span class="chip">Business Bay</span>
+          <span class="chip">Sports City</span>
+          <span class="chip">Motor City</span>
+        </div>
+      </div>
     </div>
-    <div class="about-media" aria-hidden="true">
+    <div class="about-media reveal" aria-hidden="true">
       <div class="wood-swatch swatch-1"></div>
       <div class="wood-swatch swatch-2"></div>
       <div class="wood-swatch swatch-3"></div>
@@ -89,48 +107,75 @@
   <div class="wrap">
     <p class="section-eyebrow center">What We Supply</p>
     <h2 class="center">Our Product Range</h2>
+    <p class="center section-intro">Click a category for more detail.</p>
     <div class="product-grid">
-      <article class="product-card">
+      <article class="product-card" tabindex="0">
         <div class="product-icon">⬛</div>
         <h3>Plywood</h3>
-        <p>Marine, commercial and shuttering plywood in a full range of grades and thicknesses — built for formwork, furniture and fit-out.</p>
+        <p class="product-summary">A material manufactured from thin layers, or "plies", of wood veneer glued together.</p>
+        <p class="product-more">Marine, commercial and shuttering grades in a full range of thicknesses — built for formwork, furniture and fit-out, and graded on arrival so what you order is what arrives.</p>
       </article>
-      <article class="product-card">
+      <article class="product-card" tabindex="0">
+        <div class="product-icon">🌿</div>
+        <h3>Veneer</h3>
+        <p class="product-summary">Thin slices of natural wood used to give a premium finish to panels and furniture.</p>
+        <p class="product-more">A wide range of species and cuts for joinery, cabinetry and feature walls — the detail that gives high-end interiors their finish.</p>
+      </article>
+      <article class="product-card" tabindex="0">
         <div class="product-icon">🪵</div>
         <h3>Hardwood</h3>
-        <p>Dense, durable hardwood species for structural work, decking and fine joinery, chosen for strength and finish.</p>
+        <p class="product-summary">Wood from broad-leaved, dicot trees — dense, durable and built to last.</p>
+        <p class="product-more">Chosen for structural work, decking and fine joinery where strength and a quality finish both matter.</p>
       </article>
-      <article class="product-card">
+      <article class="product-card" tabindex="0">
         <div class="product-icon">🌲</div>
         <h3>Softwood</h3>
-        <p>Versatile softwood timber for construction, carpentry and general-purpose use, stocked in standard and custom sizes.</p>
+        <p class="product-summary">Wood from gymnosperm trees such as conifers — versatile and widely used.</p>
+        <p class="product-more">Stocked in standard and custom sizes for construction, carpentry and general-purpose use across sites and workshops.</p>
       </article>
-      <article class="product-card">
+      <article class="product-card" tabindex="0">
+        <div class="product-icon">🪚</div>
+        <h3>Timber</h3>
+        <p class="product-summary">Sawn wood, cut and dimensioned, ready for construction and carpentry work.</p>
+        <p class="product-more">Supplied cut and graded to spec — the backbone material behind most of our contractor and site orders.</p>
+      </article>
+      <article class="product-card" tabindex="0">
         <div class="product-icon">▬</div>
         <h3>Boards</h3>
-        <p>MDF, chipboard and speciality boards for interiors, cabinetry and retail fit-outs — cut and finished to spec.</p>
+        <p class="product-summary">Flat, thin, rectangular panels used for a particular purpose.</p>
+        <p class="product-more">MDF, chipboard and speciality boards for interiors, cabinetry and retail fit-outs — cut and finished to spec.</p>
+      </article>
+      <article class="product-card" tabindex="0">
+        <div class="product-icon">◧</div>
+        <h3>Fiber Boards (MDF)</h3>
+        <p class="product-summary">Engineered wood made by breaking down fibers and binding them under heat and pressure.</p>
+        <p class="product-more">A smooth, consistent panel for cabinetry, mouldings and interior fit-out, held in depth across our stock locations.</p>
       </article>
     </div>
   </div>
 </section>
 
 <section class="why" id="why">
-  <div class="wrap why-grid">
-    <div class="why-item">
-      <h3>01 &middot; Quality Stock</h3>
-      <p>Every batch is graded on arrival — what you order is what arrives, every time.</p>
-    </div>
-    <div class="why-item">
-      <h3>02 &middot; Fast Turnaround</h3>
-      <p>Four stock locations across Dubai mean shorter lead times on bulk and urgent orders.</p>
-    </div>
-    <div class="why-item">
-      <h3>03 &middot; Trade Pricing</h3>
-      <p>Competitive rates for contractors and recurring clients, with flexible order sizes.</p>
-    </div>
-    <div class="why-item">
-      <h3>04 &middot; 25+ Years Trusted</h3>
-      <p>A long-standing name in UAE timber, backed by the wider Nine Star group.</p>
+  <div class="wrap">
+    <p class="section-eyebrow center">Why Choose Us</p>
+    <h2 class="center">We're Built For The Job</h2>
+    <div class="why-grid">
+      <div class="why-item reveal">
+        <h3>01 &middot; We're Experienced</h3>
+        <p>Experienced professionals who will not only meet, but exceed, your expectations — on every order.</p>
+      </div>
+      <div class="why-item reveal">
+        <h3>02 &middot; We're Flexible</h3>
+        <p>Responsive, agile and client-oriented — four stock locations across Dubai mean shorter lead times on bulk and urgent orders.</p>
+      </div>
+      <div class="why-item reveal">
+        <h3>03 &middot; We're Quick</h3>
+        <p>We highly value your time, and work to find the best solution as fast as possible.</p>
+      </div>
+      <div class="why-item reveal">
+        <h3>04 &middot; We're Cost-Effective</h3>
+        <p>Competitive trade pricing for contractors and recurring clients, with flexible order sizes.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -139,23 +184,43 @@
   <div class="wrap">
     <p class="section-eyebrow center">Client Feedback</p>
     <h2 class="center">What Our Clients Say</h2>
-    <div class="testimonial-grid">
-      <blockquote class="testimonial">
-        <p>&ldquo;Reliable stock and honest pricing — exactly what we need for ongoing site work.&rdquo;</p>
-        <cite>Contracting Client, Dubai</cite>
-      </blockquote>
-      <blockquote class="testimonial">
-        <p>&ldquo;Nine Star has supplied our joinery workshop for years. Consistent grading, every order.&rdquo;</p>
-        <cite>Joinery &amp; Fit-out Client</cite>
-      </blockquote>
-      <blockquote class="testimonial">
-        <p>&ldquo;Quick to deliver even on short notice. A dependable supplier for our developments.&rdquo;</p>
-        <cite>Developer, Dubai</cite>
-      </blockquote>
-      <blockquote class="testimonial">
-        <p>&ldquo;Good range, fair rates, and a team that actually knows their timber.&rdquo;</p>
-        <cite>Retail Client</cite>
-      </blockquote>
+    <div class="testimonial-carousel">
+      <div class="testimonial-track" id="testimonialTrack">
+        <blockquote class="testimonial">
+          <p>&ldquo;Nine Star Trading have only sold the best quality material to us. I never have any tension about returning material. The staff is very nice and friendly and makes it easy to buy variety of material from them.&rdquo;</p>
+          <cite>Mohammad Asam &mdash; Starpecker</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>&ldquo;Nine Star has always been at the forefront of their industry with their product quality, price reliability and the compassion of their staff. They always strive to match the market rates and exceed market qualities in material, and have remained a key supplier historically and will remain so in the future.&rdquo;</p>
+          <cite>Irshad Ahmad &mdash; Global Contracting</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>&ldquo;We at Thoresen Group would like to express our gratefulness for the existence of a company like Nine Star Trading in the timber supply industry of UAE — a sales team well informed of their products, good service, best quality, and always on time. We will definitely recommend them to all our supporting companies and colleagues.&rdquo;</p>
+          <cite>Micheal Laud &mdash; Thoresen Group</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>&ldquo;Nine Star Trading has been one of the first suppliers we contacted when we came to Dubai in 2004. Ever since, they have been at the top of our list due to their constant persistence in providing good quality material and fast delivery times. We will always work with Nine Star Trading on all our future projects.&rdquo;</p>
+          <cite>Roy Srinivasan &mdash; Royal Interiors LLC</cite>
+        </blockquote>
+      </div>
+      <div class="testimonial-controls">
+        <button class="t-arrow" id="tPrev" aria-label="Previous testimonial">&larr;</button>
+        <div class="t-dots" id="tDots"></div>
+        <button class="t-arrow" id="tNext" aria-label="Next testimonial">&rarr;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="owner" id="owner">
+  <div class="wrap owner-inner reveal">
+    <div class="owner-photo" aria-hidden="true">
+      <span>Owner Photo</span>
+    </div>
+    <div class="owner-copy">
+      <p class="section-eyebrow">A Word From Our Owner</p>
+      <h2>Personal message, coming soon.</h2>
+      <p class="owner-placeholder">This space is ready for a short personal note and photo from the owner — send over the text and a photo and it goes straight in here.</p>
     </div>
   </div>
 </section>
@@ -183,6 +248,10 @@
         <li><strong>General:</strong> <a href="mailto:info@ninestar.ae">info@ninestar.ae</a></li>
         <li><strong>Address:</strong> Al Quoz Industrial Area 1, Opp. Al Khail Mall, Dubai, UAE</li>
       </ul>
+      <div class="social-row">
+        <a href="https://www.facebook.com/Ninestartradingcollc" target="_blank" rel="noopener" aria-label="Facebook" class="social-btn">f</a>
+        <a href="https://www.linkedin.com/company/nine-star-trading/about/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-btn">in</a>
+      </div>
     </div>
     <form class="contact-form" onsubmit="event.preventDefault(); window.location.href='mailto:sales@ninestar.ae?subject=' + encodeURIComponent('Quote Request from ' + (this.name.value||'Website')) + '&body=' + encodeURIComponent(this.message.value + '\n\nFrom: ' + this.name.value + ' (' + this.email.value + ')');">
       <label>Name<input type="text" name="name" required></label>
@@ -196,16 +265,13 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div class="footer-brand">
-      <svg class="brand-mark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="Nine Star Trading Co. logo">
-        <polygon points="50,2 60.58,35.44 95.65,35.17 67.12,55.56 78.21,88.83 50,68 21.79,88.83 32.88,55.56 4.35,35.17 39.42,35.44" fill="#6E2A22"/>
-        <circle cx="50" cy="50" r="23" fill="none" stroke="#1a1a1a" stroke-width="3.5"/>
-        <circle cx="50" cy="50" r="19" fill="#fff"/>
-        <path d="M50 37 C59 42 60 59 50 65 C40 59 41 42 50 37 Z" fill="#1a1a1a"/>
-      </svg>
+      <img class="brand-mark" src="images/logo.png" alt="Nine Star Trading Co. logo">
       <span>Nine Star Trading Co.</span>
     </div>
     <p>&copy; <span id="year"></span> Nine Star Trading Co. Part of the Nine Star Group.</p>
     <div class="footer-links">
+      <a href="https://www.facebook.com/Ninestartradingcollc" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.linkedin.com/company/nine-star-trading/about/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://www.ninestarproperties.ae" target="_blank" rel="noopener">Nine Star Properties</a>
       <a href="#contact">Contact</a>
     </div>
@@ -214,6 +280,8 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile nav
   const toggle = document.getElementById('navToggle');
   const mobileNav = document.getElementById('mobileNav');
   toggle.addEventListener('click', () => {
@@ -224,6 +292,74 @@
     mobileNav.classList.remove('open');
     toggle.classList.remove('open');
   }));
+
+  // Product cards: tap to expand on touch devices
+  document.querySelectorAll('.product-card').forEach(card => {
+    card.addEventListener('click', () => card.classList.toggle('open'));
+  });
+
+  // Sticky header shrink on scroll
+  const header = document.querySelector('.site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // Animated stat counters
+  const statEls = document.querySelectorAll('.stat-num');
+  const statObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = parseInt(el.dataset.target, 10);
+        const duration = 1400;
+        const start = performance.now();
+        function tick(now) {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.round(eased * target);
+          if (progress < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+        statObserver.unobserve(el);
+      }
+    });
+  }, { threshold: 0.4 });
+  statEls.forEach(el => statObserver.observe(el));
+
+  // Testimonial carousel
+  const track = document.getElementById('testimonialTrack');
+  const slides = track.children;
+  const dotsWrap = document.getElementById('tDots');
+  let current = 0;
+  for (let i = 0; i < slides.length; i++) {
+    const dot = document.createElement('button');
+    dot.className = 't-dot';
+    dot.setAttribute('aria-label', 'Go to testimonial ' + (i + 1));
+    dot.addEventListener('click', () => goTo(i));
+    dotsWrap.appendChild(dot);
+  }
+  const dots = dotsWrap.querySelectorAll('.t-dot');
+  function goTo(i) {
+    current = (i + slides.length) % slides.length;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    dots.forEach((d, idx) => d.classList.toggle('active', idx === current));
+  }
+  document.getElementById('tPrev').addEventListener('click', () => goTo(current - 1));
+  document.getElementById('tNext').addEventListener('click', () => goTo(current + 1));
+  goTo(0);
+  setInterval(() => goTo(current + 1), 6000);
 </script>
 </body>
 </html>
